@@ -7,4 +7,7 @@ Markov Chain Control implementation:
 Using OpenAI Gym [(environment)](https://github.com/openai/gym/blob/master/gym/envs/toy_text/blackjack.py)
 
 # 2 - Taxi 
-Sarsa implementations; expected-sarsa, sarsa-max (Q-learning), with $\epsilon$-greedy policy selection.
+Sarsa implementations; expected-sarsa, sarsa-max (Q-learning), with $\{epsilon}$-greedy policy selection.
+\[
+ \Epsilon \epsilon \Alpha \alpha \Beta \beta \Gamma \gamma \Omega \omega
+\]
