@@ -58,3 +58,19 @@ There are 500 discrete states since there are 25 taxi positions, 5 possible loca
     "|Y| : |B: |",
     "+---------+",
     ]
+
+### Results
+I did grid-search over below parameters: 
+    epsilon = probability of selecting non-optimal policy (exploration)
+    epsilon_decay = multiplier to reduce epsilon over iterations
+    epsilon_min = minimum level of epsilon
+    alpha = weight used for updating Q table ($Q(S_t, A_t) = Q(S_t, A_t) + \alpha*(G_t - Q(S_t, A_t)$) 
+    gamma = discount for cumulative reward
+
+See results for each parameter settings here: 
+[(0)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls.txt)
+[(2)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_2.txt)
+[(3)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_3.txt)
+[(4)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_4.txt)
+[(5)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_5.txt)
+[(6)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_6.txt)
