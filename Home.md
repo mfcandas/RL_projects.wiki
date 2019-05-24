@@ -1,4 +1,4 @@
-Welcome to the RL_projects wiki! I share my RL projects in this page: 
+I share my **Reinforcement Learning** projects at this repository: 
 
 # 1 - Blackjack
 Markov Chain Control implementation: 
