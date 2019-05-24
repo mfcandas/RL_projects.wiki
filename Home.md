@@ -61,11 +61,11 @@ There are 500 discrete states since there are 25 taxi positions, 5 possible loca
 
 ### Results
 I did grid-search over below parameters: 
-    epsilon = probability of selecting non-optimal policy (exploration)
-    epsilon_decay = multiplier to reduce epsilon over iterations
-    epsilon_min = minimum level of epsilon
-    alpha = weight used for updating Q table ($$Q(S_t, A_t) = Q(S_t, A_t) + \alpha*(G_t - Q(S_t, A_t)$$) 
-    gamma = discount for cumulative reward
+*     epsilon = probability of selecting non-optimal policy (exploration)
+*     epsilon_decay = multiplier to reduce epsilon over iterations
+*     epsilon_min = minimum level of epsilon
+*     alpha = weight used for updating Q table ($$Q(S_t, A_t) = Q(S_t, A_t) + \alpha*(G_t - Q(S_t, A_t)$$) 
+*     gamma = discount for cumulative reward
 
 See grid search results here (each file has output for several set of parameters): 
 [(0)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls.txt)
