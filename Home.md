@@ -1,16 +1,18 @@
 I share my **Reinforcement Learning** projects at this repository: 
 
 # 1 - Blackjack
-Markov Chain Control implementation: 
+Markov Chain Control implementation 
 [(code)](https://github.com/mfcandas/RL_projects/tree/master/blackjack).
 
-Using OpenAI Gym [(environment)](https://github.com/openai/gym/blob/master/gym/envs/toy_text/blackjack.py)
+Using OpenAI Gym 
+[(environment)](https://github.com/openai/gym/blob/master/gym/envs/toy_text/blackjack.py)
 
 # 2 - Taxi 
 Sarsa implementations; expected-sarsa, sarsa-max (Q-learning), with epsilon-greedy policy selection.
 [(code)](https://github.com/mfcandas/RL_projects/tree/master/lab-taxi).
 
-Using OpenAI Gym [(environment)](https://github.com/openai/gym/blob/master/gym/envs/toy_text/taxi.py)
+Using OpenAI Gym 
+[(environment)](https://github.com/openai/gym/blob/master/gym/envs/toy_text/taxi.py)
 
 ## Problem Description from OpenAI 
 
