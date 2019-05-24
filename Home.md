@@ -74,3 +74,14 @@ See results for each parameter settings here:
 [(4)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_4.txt)
 [(5)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_5.txt)
 [(6)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_6.txt)
+
+The best average return I could get was with the below parameters: 
+    epsilon: 0.1
+    epsilon_decay: 0.99
+    epsilon_min: 0.0
+    alpha: 0.3
+    gamma: 1
+    Best avg reward: 9.57
+
+
+
