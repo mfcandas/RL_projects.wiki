@@ -67,7 +67,7 @@ I did grid-search over below parameters:
     alpha = weight used for updating Q table ($$Q(S_t, A_t) = Q(S_t, A_t) + \alpha*(G_t - Q(S_t, A_t)$$) 
     gamma = discount for cumulative reward
 
-See results for each parameter settings here: 
+See grid search results here (each file has output for several set of parameters): 
 [(0)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls.txt)
 [(2)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_2.txt)
 [(3)](https://github.com/mfcandas/RL_projects/blob/master/lab-taxi/restuls_3.txt)
@@ -84,5 +84,4 @@ The best average return I could get was with the below parameters:
     gamma: 1
     Best avg reward: 9.57
 ```
-
 
