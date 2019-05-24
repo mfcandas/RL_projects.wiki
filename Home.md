@@ -48,6 +48,7 @@ There are 500 discrete states since there are 25 taxi positions, 5 possible loca
 
     state space is represented by:
         (taxi_row, taxi_col, passenger_location, destination)
+        (5 x 5) * (R, G, B, Y, at Taxi) * (R, G, B, Y) = 500 states
 
     MAP = [
     "+---------+",
