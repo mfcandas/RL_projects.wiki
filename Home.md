@@ -45,12 +45,16 @@ There are 500 discrete states since there are 25 taxi positions, 5 possible loca
     - yellow: empty taxi
     - green: full taxi
     - other letters (R, G, B and Y): locations for passengers and destinations
-    actions:
-    - 0: south
-    - 1: north
-    - 2: east
-    - 3: west
-    - 4: pickup
-    - 5: dropoff
+
     state space is represented by:
         (taxi_row, taxi_col, passenger_location, destination)
+
+    MAP = [
+    "+---------+",
+    "|R: | : :G|",
+    "| : : : : |",
+    "| : : : : |",
+    "| | : | : |",
+    "|Y| : |B: |",
+    "+---------+",
+    ]
