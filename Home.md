@@ -64,7 +64,7 @@ I did grid-search over below parameters:
     epsilon = probability of selecting non-optimal policy (exploration)
     epsilon_decay = multiplier to reduce epsilon over iterations
     epsilon_min = minimum level of epsilon
-    alpha = weight used for updating Q table ($Q(S_t, A_t) = Q(S_t, A_t) + \alpha*(G_t - Q(S_t, A_t)$) 
+    alpha = weight used for updating Q table ($$Q(S_t, A_t) = Q(S_t, A_t) + \alpha*(G_t - Q(S_t, A_t)$$) 
     gamma = discount for cumulative reward
 
 See results for each parameter settings here: 
